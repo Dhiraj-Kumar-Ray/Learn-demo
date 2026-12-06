@@ -1,2 +1,3 @@
 # Learn-demo
-this a demo repository to learn about Git and Github
+This a demo repository to learn about Git and Github
+Author - Dhiraj Ray
